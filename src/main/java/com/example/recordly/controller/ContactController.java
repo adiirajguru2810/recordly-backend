@@ -1,5 +1,5 @@
-
 package com.example.recordly.controller;
+
 import org.springframework.web.bind.annotation.CrossOrigin;
 import com.example.recordly.model.Contact;
 import com.example.recordly.service.ContactService;
@@ -11,7 +11,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/contacts")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "https://crud-livid-seven.vercel.app",
+        "http://localhost:5173"
+})
 public class ContactController {
 
     private final ContactService contactService;
